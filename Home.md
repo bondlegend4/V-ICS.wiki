@@ -46,16 +46,17 @@ That script downloads the latest stable version of V-ICS from our official [Dock
 
 
 # Development
+![GitHub]()![Java]()![Spring]()![MySQL]()
 
-![GitHub]() ![Java]()![Spring]()![MySQL]()
-
-Are you new to our project? Do you want to start adding some awesome stuff? First, you have to install all required libraries and dependencies. To make it easier, we prepared a step-by-step tutorial. Then, if your application has been built successfully, you can start developing new features. For people who do not know what to do at the beginning, we prepared instructions for two of the most popular Java IDEs.
+Are you new to our project? Do you want to start adding some awesome stuff? First, you have to install all required libraries and dependencies. To make it easier, we prepared a [step-by-step tutorial](https://github.com/bondlegend4/V-ICS/wiki#booting-the-application). Then, if your application has been built successfully, you can start developing new features. For people who do not know what to do at the beginning, we prepared instructions for VSCodium [to be written].
 
 ## Preparing the environment
 
 
 ## Code Documentation
 
+## Quick tips
+- [Helm - relationship between charts and packages](https://helm.sh/docs/intro/using_helm/#creating-your-own-charts)
 
 # Rules
 
