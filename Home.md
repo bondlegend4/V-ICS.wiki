@@ -7,16 +7,13 @@ An open-source project for a supervisory control and data acquisition system is 
 Works on:
 
 ## Booting the application
-
-&nbsp;
-
 - **IMPORTANT**  
     If you decide to use docker in production, you need to configure volumes to permanently store data: https://docs.docker.com/storage/volumes/
 
-The easiest way to start with Scada-LTS is to launch the docker environment described inside the docker-compose.yml.zip file. It would be best to install a Docker engine on your machine. Then you can download that file, unzip and in the directory where you save that file, you can type:
+The easiest way to start with V-ICS is to launch the Kubernetes environment. It would be best to install a Kubernetes engine and helm on your machine. Then you can download this repository, unzip and in the directory where you save that file, you can type:
 
 ```shell
-docker-compose up
+make all
 ```
 
 That command will start the "database" and "scadalts" docker containers, and then you can access the application at the following address from your browser: `localhost:8080/Scada-LTS`. Default user: admin/admin.
