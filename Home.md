@@ -30,7 +30,7 @@ That command will start the "database" and "scadalts" docker containers, and the
     ```
     
 
-That script downloads the latest stable version of Scada-LTS from our official Docker Hub repository. Our Docker tutorial provides more details on configuring the application.
+That script downloads the latest stable version of V-ICS from our official [Docker Hub repository](). Our [Docker tutorial]() provides more details on configuring the application.
 
 
 ### Local deployment
@@ -41,7 +41,7 @@ That script downloads the latest stable version of Scada-LTS from our official D
 
 #### 📚 Example scenario
 
-**Are you new to the V-ICS? 👶🏻** 
+**Are you new to the V-ICS?** 
 
 # Social channels
 
@@ -65,8 +65,8 @@ Are you new to our project? Do you want to start adding some awesome stuff? Firs
 One rule to rule them all!  
 To keep our project clean, we introduced some rules that should be obeyed. They are described in the following sections:
 
-- Contribution rules
-- Merge conflicts
-- Unit test rules
+- [Contribution rules]()
+- [Merge conflicts]()
+- [Unit test rules]()
 
 # Authors
