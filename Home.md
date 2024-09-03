@@ -36,7 +36,7 @@ docker run -it --rm --privileged -p 8080:8080 openplc:v3
 Once OpenPLC container had been built move  back to the V-ICS directory and you can type:
 
 ``` shell
-docker-compose up
+docker compose up
 ```
 
 That command will start the "database" and "scadalts" docker containers, and then you can access the application at the following address from your browser: `localhost:8080/Scada-LTS`. Default user: admin/admin.
@@ -45,8 +45,8 @@ That command will start the "database" and "scadalts" docker containers, and the
     Sometimes, the "scadalts" docker container is loaded faster than the "database," so you can see that the application is not available. To fix that problem, you can start them manually in the following order:
     
     ```
-    docker-compose up database
-    docker-compose up scadalts
+    docker compose up database
+    docker compose up scadalts
     ```
     
 
