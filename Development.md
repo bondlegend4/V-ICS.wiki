@@ -41,3 +41,12 @@ bin/activate
    The output should point to the `test_env` directory.
 
 Now you have successfully set up and activated a Python environment called `test_env` inside the `openplc` folder. You can install packages and develop your project within this isolated environment.
+
+To deactivate (disable) a Python virtual environment, follow these steps based on your operating system:
+   Simply run the following command in your terminal or command prompt:
+
+   ```bash
+   deactivate
+   ```
+
+After running `deactivate`, your terminal will return to its normal state, and the virtual environment will no longer be active. You can now work outside of the `test_env` environment or activate a different one if needed.
