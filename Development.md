@@ -12,7 +12,7 @@ To set up a Python virtual environment in a folder called `openplc` and name it 
    Use Python’s `venv` module to create a virtual environment named `test_env`.
 
    ```bash
-   python -m venv test_env
+   python -m venv env
    ```
 
 3. **Activate the virtual environment:**
@@ -20,13 +20,14 @@ To set up a Python virtual environment in a folder called `openplc` and name it 
    - **On Windows:**
 
      ```bash
-     test_env\Scripts\activate
+     env\Scripts\activate
      ```
 
    - **On macOS/Linux:**
 
      ```bash
-     source ./bin/activate
+     source ./env/bin/activate
+bin/activate
      ```
 
 4. **Verify that the environment is active:**
