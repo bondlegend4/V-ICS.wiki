@@ -26,7 +26,7 @@ To set up a Python virtual environment in a folder called `openplc` and name it 
    - **On macOS/Linux:**
 
      ```bash
-     source test_env/bin/activate
+     source ./bin/activate
      ```
 
 4. **Verify that the environment is active:**
